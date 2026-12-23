@@ -85,7 +85,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node
-        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: ".node-version"
           cache: npm
@@ -108,7 +108,7 @@ jobs:
       # read-only one for scaffolding.
       - name: Mint a token for the uploads repository
         id: uploads-token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           app-id: ${{ secrets.UPLOADS_APP_ID }}
           private-key: ${{ secrets.UPLOADS_APP_PRIVATE_KEY }}
